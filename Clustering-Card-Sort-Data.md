@@ -1,6 +1,6 @@
 (work in progress)
 
-# Clustering Card Sort Data
+# Why Cluster Card Sort Data?
 
 Clustering can show how items can be grouped together *in ways that make sense to your users*. For example, you might use clustering to help you figure out what section of a website a specific page belongs in. 
 
