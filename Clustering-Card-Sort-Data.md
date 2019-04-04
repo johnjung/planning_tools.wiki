@@ -1,6 +1,6 @@
 (work in progress)
 
-# Why Cluster Card Sort Data?
+# Why Clustering?
 
 Clustering can show how items can be grouped together *in ways that make sense to your users*. For example, you might use clustering to help you figure out what section of a website a specific page belongs in. 
 
@@ -9,7 +9,7 @@ The following procedure works for two types of card sorts:
 * **open**, where participants place items into whatever groups they like.
 * **closed**, where participants place items into pre-selected groups. 
 
-## Example: The Beer Flavor Wheel
+# Example: The Beer Flavor Wheel
 
 We'll a card sort of data from a beer flavor wheel as an example. I first saw one of these flavor wheels during a brewery tour at the New Glarus brewery in Wisconsin. I learned that the wheel can be useful for off-flavor training, where brewers sensitize their palates to aid the quality control process. I also assume charts like these are helpful in the process of inventing new beers.
 
