@@ -1,6 +1,6 @@
 (work in progress)
 
-Clustering can help you see how items can be grouped together *in ways that make sense to your users*. For example, you might use clustering to help you figure out what section of a website a specific page belongs in when you're doing information architecture work. 
+Clustering can help you see how items can be grouped together *in ways that make sense to your users*. For example, you might use clustering to help you figure out what section of a website a specific page belongs in. 
 
 The following procedure works for two types of card sorts:
 
