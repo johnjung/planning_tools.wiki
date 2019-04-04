@@ -13,7 +13,7 @@ The following procedure works for two types of card sorts:
 
 We'll a card sort of data from a beer flavor wheel as an example. I first saw one of these flavor wheels during a brewery tour at the [New Glarus Brewing Co.](https://newglarusbrewing.com) in Wisconsin. I learned that the wheel can be useful for off-flavor training, where brewers sensitize their palates to aid the quality control process. 
 
-The first beer flavor wheel was developed by M.C. Meilgaard in the 1970's. I borrowed flavor descriptors from one of the alternate (and less technical) flavor wheels available online. Most of these diagrams are arranged in a circle, where flavors that are "neighbors" can be assumed to be similar. I was curious about what relationships might exist "across the wheel", when flavors aren't direct neighbors. 
+The first beer flavor wheel was developed by M.C. Meilgaard in the 1970's. I borrowed flavor descriptors from one of the alternate (and less technical) flavor wheels available online. Most of these diagrams are arranged in a circle, where flavors that are "neighbors" can be assumed to be similar. I was curious about what relationships might exist "across the wheel", when flavors aren't direct neighbors in the diagram.
 
 To play with this question, I did three open card sorts of the flavors on the wheel. Data summarizing these tests is available as a [sample](https://github.com/johnjung/insight_matrix/blob/master/sample_data/beer_flavor_wheel.csv) in the insight_matrix package. The data is a CSV spreadsheet with three columns: the first column is a string that uniquely identifies the specific card sort that produced the data. In this data set there were three tests: they're labeled "A", "B", and "C". 
 
