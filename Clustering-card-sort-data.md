@@ -2,7 +2,10 @@
 
 When doing information architecture work, clustering can help you see how items can be grouped together in ways that make sense to your users. For example, you might use clustering to help you figure out what section of a website a specific page belongs in.
 
-The following procedure works for both open card sorts, where test participants are allowed to place items into whatever groups they like, and closed card sorts, where participants place items in pre-selected groups. 
+The following procedure works for two types of card sorts:
+
+* **open card sorts**, where test participants are allowed to place items into whatever groups they like.
+* **closed card sorts**, where participants place items in pre-selected groups. 
 
 ## Example: The Beer Flavor Wheel
 
