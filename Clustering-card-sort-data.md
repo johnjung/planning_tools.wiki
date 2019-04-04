@@ -4,8 +4,8 @@ Clustering can help you see how items can be grouped together *in ways that make
 
 The following procedure works for two types of card sorts:
 
-* **open**: test participants place items into whatever groups they like.
-* **closed**: test participants place items into pre-selected groups. 
+* **open**, where participants place items into whatever groups they like.
+* **closed**, where participants place items into pre-selected groups. 
 
 ## Example: The Beer Flavor Wheel
 
