@@ -4,8 +4,8 @@ When doing information architecture work, clustering can help you see how items 
 
 The following procedure works for two types of card sorts:
 
-* **open card sorts**, where test participants are allowed to place items into whatever groups they like.
-* **closed card sorts**, where participants place items in pre-selected groups. 
+* **open**: test participants place items into whatever groups they like.
+* **closed**: test participants place items into pre-selected groups. 
 
 ## Example: The Beer Flavor Wheel
 
