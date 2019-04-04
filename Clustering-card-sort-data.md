@@ -4,6 +4,8 @@ When doing information architecture work, clustering can help you see how items 
 
 The following procedure works for both open card sorts, where test participants are allowed to place items into whatever groups they like, and closed card sorts, where participants place items in pre-selected groups. 
 
+## Example: The Beer Flavor Wheel
+
 We'll a card sort of data from a beer flavor wheel as an example. I first saw one of these flavor wheels during a brewery tour at the New Glarus brewery in Wisconsin. I learned that the wheel can be useful for off-flavor training, where brewers sensitize their palates to aid the quality control process. I also assume charts like these are helpful in the process of inventing new beers.
 
 The first beer flavor wheel was developed by M.C. Meilgaard in the 1970's. I borrowed flavor descriptors from one of the alternate (and less technical) flavor wheels available online. Most of these diagrams are arranged in a circle, where flavors that are "neighbors" on the wheel are similar. I was curious about relationships that might exist between flavors that aren't neighbors, when all flavors are arranged this way.
